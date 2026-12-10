@@ -37,6 +37,18 @@
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/"/>
 	</url>
 	<url>
+		<loc>https://altho.github.io/audren-pages/bibliography/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/bibliography/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/bibliography/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/bibliography/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/bibliography/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/bibliography/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/bibliography/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/bibliography/"/>
+	</url>
+	<url>
 		<loc>https://altho.github.io/audren-pages/media/</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/media/"/>
 		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/media/"/>
