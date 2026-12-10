@@ -1,1 +1,0 @@
-import{a as e,o as t,r as n,u as r}from"./DKWCzvUm.js";import{a as i}from"./CUpBnWxD.js";function a(e){let[t,n=``]=e.split(/(?=[?#])/);return(t.endsWith(`/`)?t:`${t}/`)+n}var o=r;function s(n,r=e()){return t(o(a(n)),{locale:r})}function c(e){return i(new URL(n(e.href),e))}export{s as n,c as t};
