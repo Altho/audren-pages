@@ -1,0 +1,1 @@
+import{a as e}from"./PJCM9fbr.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Avec`:`With`),n=((t,n={})=>(n.locale??e())===`fr`?`${t?.name}, clip officiel`:`${t?.name}, official video`);export{t as n,n as t};
