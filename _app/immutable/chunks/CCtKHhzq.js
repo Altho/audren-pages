@@ -1,1 +1,0 @@
-import{a as e}from"./PJCM9fbr.js";var t=((t={},n={})=>(n.locale??e(),`Blog`));export{t};

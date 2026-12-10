@@ -1,0 +1,1 @@
+import{a as e}from"./DKWCzvUm.js";var t=((t={},n={})=>(n.locale??e(),`Blog`));export{t};
