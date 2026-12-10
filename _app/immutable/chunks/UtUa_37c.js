@@ -1,0 +1,1 @@
+import{a as e}from"./DVXL8Tj7.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Toutes les sorties`:`All releases`);export{t};

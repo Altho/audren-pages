@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /audren-pages/admin
+Disallow: /audren-pages/not-found
+
+Sitemap: https://altho.github.io/audren-pages/sitemap.xml
