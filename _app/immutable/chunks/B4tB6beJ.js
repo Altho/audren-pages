@@ -1,1 +1,0 @@
-import{a as e}from"./DRWnLILW.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Cette page n’existe pas, ou plus.`:`This page does not exist, or no longer does.`),n=((t={},n={})=>(n.locale??e())===`fr`?`Page introuvable`:`Page not found`);export{t as n,n as t};

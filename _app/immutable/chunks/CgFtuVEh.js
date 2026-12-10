@@ -1,0 +1,1 @@
+import{a as e}from"./DdTGbGbm.js";var t=((t,n={})=>(n.locale??e())===`fr`?`Pochette de ${t?.name}`:`${t?.name} cover`),n=((t={},n={})=>(n.locale??e(),`Label`)),r=((t={},n={})=>(n.locale??e())===`fr`?`Sortie`:`Released`);export{n,t as r,r as t};
