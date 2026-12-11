@@ -1,1 +1,0 @@
-import{a as e}from"./BLdZ5fNb.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Avec`:`With`),n=((t,n={})=>(n.locale??e())===`fr`?`${t?.name}, clip officiel`:`${t?.name}, official video`);export{t as n,n as t};

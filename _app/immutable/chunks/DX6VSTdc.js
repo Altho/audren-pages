@@ -1,1 +1,0 @@
-import{a as e}from"./BLdZ5fNb.js";var t=((t={},n={})=>(n.locale??e(),`Blog`));export{t};

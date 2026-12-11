@@ -1,0 +1,1 @@
+import{a as e}from"./Dk0NQn_l.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Toutes les sorties`:`All releases`),n=((t={},n={})=>(n.locale??e(),`Album`)),r=((t={},n={})=>(n.locale??e(),`EP`)),i=((t={},n={})=>(n.locale??e(),`Single`));export{t as i,r as n,n as r,i as t};
