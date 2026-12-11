@@ -1,0 +1,1 @@
+import{a as e}from"./CM56Jyjq.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Avec`:`With`),n=((t,n={})=>(n.locale??e())===`fr`?`${t?.name}, clip officiel`:`${t?.name}, official video`);export{t as n,n as t};
