@@ -1,0 +1,1 @@
+import{a as e}from"./BeeNJb7Q.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Tous les articles`:`All posts`);export{t};

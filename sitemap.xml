@@ -241,6 +241,18 @@
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/"/>
 	</url>
 	<url>
+		<loc>https://altho.github.io/audren-pages/blog/quis-nostrud-exercitation/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/quis-nostrud-exercitation/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/quis-nostrud-exercitation/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/quis-nostrud-exercitation/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/blog/quis-nostrud-exercitation/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/quis-nostrud-exercitation/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/quis-nostrud-exercitation/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/quis-nostrud-exercitation/"/>
+	</url>
+	<url>
 		<loc>https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/"/>
 		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/ut-enim-ad-minim-veniam/"/>
