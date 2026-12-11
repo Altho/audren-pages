@@ -216,4 +216,40 @@
 		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/si-tu-veux-monsieur-digital-released/"/>
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/si-tu-veux-monsieur-digital-released/"/>
 	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/lorem-ipsum-dolor-sit-amet/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/blog/lorem-ipsum-dolor-sit-amet/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/lorem-ipsum-dolor-sit-amet/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/sed-do-eiusmod-tempor/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/blog/sed-do-eiusmod-tempor/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/sed-do-eiusmod-tempor/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/ut-enim-ad-minim-veniam/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/blog/ut-enim-ad-minim-veniam/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/blog/ut-enim-ad-minim-veniam/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/"/>
+	</url>
 </urlset>

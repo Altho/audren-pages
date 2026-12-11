@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+	<channel>
+		<title>Audren — Blog</title>
+		<link>https://altho.github.io/audren-pages/blog/</link>
+		<description>Audren’s blog</description>
+		<language>en</language>
+		<item>
+			<title>&quot;Si Tu Veux Monsieur&quot;  Digital released !</title>
+			<link>https://altho.github.io/audren-pages/blog/si-tu-veux-monsieur-digital-released/</link>
+			<guid isPermaLink="true">https://altho.github.io/audren-pages/blog/si-tu-veux-monsieur-digital-released/</guid>
+			<pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+			<description>Production, Bass and Guitar by Chris</description>
+		</item>
+		<item>
+			<title>Lorem ipsum dolor sit amet</title>
+			<link>https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/</link>
+			<guid isPermaLink="true">https://altho.github.io/audren-pages/blog/lorem-ipsum-dolor-sit-amet/</guid>
+			<pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+			<description>Consectetur adipiscing elit</description>
+		</item>
+		<item>
+			<title>Sed do eiusmod tempor incididunt</title>
+			<link>https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/</link>
+			<guid isPermaLink="true">https://altho.github.io/audren-pages/blog/sed-do-eiusmod-tempor/</guid>
+			<pubDate>Sat, 27 Jun 2026 00:00:00 GMT</pubDate>
+			<description>Ut labore et dolore magna aliqua</description>
+		</item>
+		<item>
+			<title>Ut enim ad minim veniam</title>
+			<link>https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/</link>
+			<guid isPermaLink="true">https://altho.github.io/audren-pages/blog/ut-enim-ad-minim-veniam/</guid>
+			<pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
+			<description>Quis nostrud exercitation ullamco</description>
+		</item>
+	</channel>
+</rss>
