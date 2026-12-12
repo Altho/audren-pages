@@ -1,0 +1,1 @@
+import{ht as e}from"./8QFbrPIO.js";var t=e({current:``,playing:!1,request:null}),n=e=>{t.request={audio:e}};export{n,t};
