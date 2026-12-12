@@ -1,1 +1,0 @@
-import{a as e}from"./8QFbrPIO.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Tous les articles`:`All posts`);export{t};
