@@ -1,1 +1,0 @@
-import{yt as e}from"./gPDTus4O.js";var t=e({current:``,playing:!1,request:null}),n=e=>{t.request={audio:e}};export{n,t};

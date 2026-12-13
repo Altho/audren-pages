@@ -85,6 +85,18 @@
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/contact/"/>
 	</url>
 	<url>
+		<loc>https://altho.github.io/audren-pages/discography/true-love/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/true-love/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/true-love/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/true-love/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/discography/true-love/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/true-love/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/true-love/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/true-love/"/>
+	</url>
+	<url>
 		<loc>https://altho.github.io/audren-pages/discography/think-freedom/</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/think-freedom/"/>
 		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/think-freedom/"/>
@@ -107,6 +119,42 @@
 		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
 		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/"/>
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/discography/smile-people-smile/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/smile-people-smile/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/smile-people-smile/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/smile-people-smile/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/discography/smile-people-smile/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/smile-people-smile/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/smile-people-smile/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/smile-people-smile/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/discography/we-re-all-lost/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/we-re-all-lost/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/we-re-all-lost/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/we-re-all-lost/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/discography/we-re-all-lost/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/we-re-all-lost/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/we-re-all-lost/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/we-re-all-lost/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/discography/when-freedom-dies/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/when-freedom-dies/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/when-freedom-dies/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/when-freedom-dies/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/discography/when-freedom-dies/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/when-freedom-dies/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/when-freedom-dies/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/when-freedom-dies/"/>
 	</url>
 	<url>
 		<loc>https://altho.github.io/audren-pages/discography/good-road/</loc>

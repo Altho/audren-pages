@@ -1,0 +1,1 @@
+import{a as e}from"./CiN9cb6l.js";var t=((t={},n={})=>(n.locale??e(),`Blog`));export{t};

@@ -1,0 +1,1 @@
+import{a as e}from"./CiN9cb6l.js";var t=((t,n={})=>(n.locale??e())===`fr`?`Acheter sur ${t?.store}`:`Buy on ${t?.store}`);export{t};

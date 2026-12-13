@@ -1,0 +1,1 @@
+import{yt as e}from"./CiN9cb6l.js";var t=e({current:``,playing:!1,request:null}),n=e=>{t.request={audio:e}};export{n,t};
