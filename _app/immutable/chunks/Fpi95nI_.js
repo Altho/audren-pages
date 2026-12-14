@@ -1,0 +1,1 @@
+import{a as e}from"./CI6-gMyG.js";var t=((t,n={})=>(n.locale??e())===`fr`?`Acheter sur ${t?.store}`:`Buy on ${t?.store}`);export{t};

@@ -1,0 +1,1 @@
+import{a as e,o as t,p as n,r}from"./CI6-gMyG.js";import{o as i}from"./B3HRopSw.js";function a(e){let[t,n=``]=e.split(/(?=[?#])/);return(t.endsWith(`/`)?t:`${t}/`)+n}var o=n;function s(n,r=e()){return t(o(a(n)),{locale:r})}function c(e){return i(new URL(r(e.href),e))}export{s as n,c as t};
