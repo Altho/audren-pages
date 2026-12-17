@@ -1,0 +1,1 @@
+import{yt as e}from"./CR7mNU-9.js";var t=e({current:``,playing:!1,request:null}),n=e=>{t.request={audio:e}};export{n,t};

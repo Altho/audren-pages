@@ -1,1 +1,0 @@
-import{a as e}from"./CI6-gMyG.js";var t=((t,n={})=>(n.locale??e())===`fr`?`Lire la vidéo : ${t?.title}`:`Play the video: ${t?.title}`);export{t};

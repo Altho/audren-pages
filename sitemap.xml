@@ -97,6 +97,18 @@
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/true-love/"/>
 	</url>
 	<url>
+		<loc>https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+	</url>
+	<url>
+		<loc>https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+	</url>
+	<url>
 		<loc>https://altho.github.io/audren-pages/discography/think-freedom/</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/think-freedom/"/>
 		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/think-freedom/"/>
@@ -109,16 +121,16 @@
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/think-freedom/"/>
 	</url>
 	<url>
-		<loc>https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
-		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/"/>
-		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+		<loc>https://altho.github.io/audren-pages/discography/we-want-funkey/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/we-want-funkey/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/we-want-funkey/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/we-want-funkey/"/>
 	</url>
 	<url>
-		<loc>https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
-		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/si-tu-veux-monsieur/"/>
-		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/si-tu-veux-monsieur/"/>
+		<loc>https://altho.github.io/audren-pages/fr/discography/we-want-funkey/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://altho.github.io/audren-pages/discography/we-want-funkey/"/>
+		<xhtml:link rel="alternate" hreflang="fr" href="https://altho.github.io/audren-pages/fr/discography/we-want-funkey/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://altho.github.io/audren-pages/discography/we-want-funkey/"/>
 	</url>
 	<url>
 		<loc>https://altho.github.io/audren-pages/discography/smile-people-smile/</loc>
