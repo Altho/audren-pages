@@ -1,0 +1,1 @@
+import{a as e}from"./DzzlDAPJ.js";var t=((t,n={})=>(n.locale??e())===`fr`?`Lire la vidéo : ${t?.title}`:`Play the video: ${t?.title}`);export{t};

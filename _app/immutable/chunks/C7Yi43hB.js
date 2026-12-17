@@ -1,0 +1,1 @@
+import{yt as e}from"./DzzlDAPJ.js";var t=e({current:``,playing:!1,request:null}),n=e=>{t.request={audio:e}};export{n,t};

@@ -1,1 +1,0 @@
-import{a as e}from"./BImYFSGs.js";var t=((t={},n={})=>(n.locale??e(),`Blog`));export{t};
