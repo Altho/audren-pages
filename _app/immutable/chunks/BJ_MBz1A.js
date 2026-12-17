@@ -1,0 +1,1 @@
+import{a as e}from"./BImYFSGs.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Bibliographie`:`French Bibliography`),n=((t={},n={})=>(n.locale??e())===`fr`?`Discographie`:`Discography`);export{t as n,n as t};
