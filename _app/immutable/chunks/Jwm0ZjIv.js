@@ -1,0 +1,1 @@
+import{a as e}from"./CHAoxycr.js";var t=((t={},n={})=>(n.locale??e())===`fr`?`Bibliographie`:`French Bibliography`),n=((t={},n={})=>(n.locale??e())===`fr`?`Musique`:`Music`);export{t as n,n as t};

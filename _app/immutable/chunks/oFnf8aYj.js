@@ -1,1 +1,0 @@
-import{a as e}from"./DzzlDAPJ.js";var t=((t,n={})=>(n.locale??e())===`fr`?`Acheter sur ${t?.store}`:`Buy on ${t?.store}`);export{t};
